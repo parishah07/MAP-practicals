@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package calculator;
+
+// The Calculator service definition.
+service Calculator {
+  // Unary RPC
+  rpc Add (TwoNumbers) returns (Result);
+  rpc Multiply (TwoNumbers) returns (Result);
+  rpc SquareRoot (Number) returns (Result);
+}
+
+// Request messages
+message TwoNumbers {
+  double num1 = 1;
+  double num2 = 2;
+}
+
+message Number {
+  double value = 1;
+}
+
+// Response message
+message Result {
+  double value = 1;
+}

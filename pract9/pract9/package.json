@@ -1,0 +1,39 @@
+{
+  "name": "circuit-breaker-microservices-demo",
+  "version": "1.0.0",
+  "description": "Microservices demonstration with circuit breaker pattern for resilience and fault tolerance",
+  "main": "index.js",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "test": "bash test-circuit-breaker.sh",
+    "test:simple": "bash test-simple.sh",
+    "start": "docker-compose up",
+    "start:build": "docker-compose up --build",
+    "start:detached": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "clean": "docker-compose down -v --rmi all",
+    "logs": "docker-compose logs -f",
+    "logs:frontend": "docker-compose logs -f frontend",
+    "logs:backend": "docker-compose logs -f backend"
+  },
+  "keywords": [
+    "microservices",
+    "circuit-breaker",
+    "resilience",
+    "fault-tolerance",
+    "docker",
+    "nodejs",
+    "opossum",
+    "prometheus"
+  ],
+  "author": "Circuit Breaker Demo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "."
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "docker": ">=20.0.0"
+  }
+}
